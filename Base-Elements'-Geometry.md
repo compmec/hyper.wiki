@@ -1,5 +1,3 @@
-# Elements and interpolations
-
 # Elements in 2D
 
 For 2D, we have in total 4 elements:
