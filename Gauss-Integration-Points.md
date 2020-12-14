@@ -6,7 +6,7 @@ If you don't know about the [Base Elements' Geometry](https://github.com/carlos-
 
 ## Triangle
 
-| <img src="https://raw.githubusercontent.com/carlos-adir/Non-linear-mechanics/main/docs/img/Tri-1pt.svg" width="100%"> | <img src="https://raw.githubusercontent.com/carlos-adir/Non-linear-mechanics/main/docs/img/Tri-3pt.svg" width="100%"> |  <img src="https://raw.githubusercontent.com/carlos-adir/Non-linear-mechanics/main/docs/img/Tri-4pt.svg" width="100%"> | 
+| <img src="https://raw.githubusercontent.com/carlos-adir/Non-linear-mechanics/docs/img/Tri-1pt.svg" width="100%"> | <img src="https://raw.githubusercontent.com/carlos-adir/Non-linear-mechanics/docs/img/Tri-3pt.svg" width="100%"> |  <img src="https://raw.githubusercontent.com/carlos-adir/Non-linear-mechanics/docs/img/Tri-4pt.svg" width="100%"> | 
 | :------------------:|:-------------:|:-------------:|
 |    1 Point          |    3 points   |    4 points   |
 
