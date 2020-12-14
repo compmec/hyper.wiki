@@ -3,11 +3,11 @@
 For 2D, we have in total 4 elements:
 
 
-<img src="https://raw.githubusercontent.com/carlos-adir/Non-linear-mechanics/main/docs/img/T3_element.svg" width="100%"> | <img src="https://raw.githubusercontent.com/carlos-adir/Non-linear-mechanics/main/docs/img/T6_element.svg" width="100%"> |
+<img src="https://raw.githubusercontent.com/carlos-adir/Non-linear-mechanics/docs/img/T3_element.svg" width="100%"> | <img src="https://raw.githubusercontent.com/carlos-adir/Non-linear-mechanics/docs/img/T6_element.svg" width="100%"> |
 :------------------:|:-------------:|
 T3 Element          |  T6 Element   | 
 
-<img src="https://raw.githubusercontent.com/carlos-adir/Non-linear-mechanics/main/docs/img/Q4_element.svg" width="100%"> | <img src="https://raw.githubusercontent.com/carlos-adir/Non-linear-mechanics/main/docs/img/Q8_element.svg" width="100%"> |
+<img src="https://raw.githubusercontent.com/carlos-adir/Non-linear-mechanics/docs/img/Q4_element.svg" width="100%"> | <img src="https://raw.githubusercontent.com/carlos-adir/Non-linear-mechanics/docs/img/Q8_element.svg" width="100%"> |
 :-------------:|:-------------:|
   Q4 Element   |  Q8 Element   |
 
