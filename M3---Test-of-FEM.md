@@ -30,6 +30,6 @@ def fct(x):
 
 As result, we have the figures given by
 
-|<img src="https://raw.githubusercontent.com/carlos-adir/Non-linear-mechanics/main/docs/tests/resultF.png" width="100%">|<img src="https://raw.githubusercontent.com/carlos-adir/Non-linear-mechanics/main/docs/tests/resultE.png" width="100%">|
+|<img src="https://raw.githubusercontent.com/carlos-adir/Non-linear-mechanics/docs/tests/resultF.png" width="100%">|<img src="https://raw.githubusercontent.com/carlos-adir/Non-linear-mechanics/docs/tests/resultE.png" width="100%">|
 |:-------------:|:-------------:|
 |  Result of F  |  Result of E  |
