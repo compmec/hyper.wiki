@@ -26,7 +26,7 @@ If you don't know about the [Base Elements' Geometry](https://github.com/carlos-
 
 ## Quadrangle
 
-| <img src="https://raw.githubusercontent.com/carlos-adir/Non-linear-mechanics/main/docs/img/Qua-1pt.svg" width="100%"> | <img src="https://raw.githubusercontent.com/carlos-adir/Non-linear-mechanics/main/docs/img/Qua-4pt.svg" width="100%"> | <img src="https://raw.githubusercontent.com/carlos-adir/Non-linear-mechanics/main/docs/img/Qua-9pt.svg" width="100%"> | 
+| <img src="https://raw.githubusercontent.com/carlos-adir/Non-linear-mechanics/docs/img/Qua-1pt.svg" width="100%"> | <img src="https://raw.githubusercontent.com/carlos-adir/Non-linear-mechanics/docs/img/Qua-4pt.svg" width="100%"> | <img src="https://raw.githubusercontent.com/carlos-adir/Non-linear-mechanics/docs/img/Qua-9pt.svg" width="100%"> | 
 | :------------------:|:-------------:|:-------------:|
 |    1 Point          |    4 points   |    9 points   |
 
